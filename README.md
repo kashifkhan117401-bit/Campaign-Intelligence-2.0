@@ -3,7 +3,7 @@
 > **Know Pakistan's audience before you spend a rupee.**   
 > *Every city. Every community. Every conversation, one engine.* 
 
-### 🌐 Live Application  
+### 🌐 Live Application   
 👉 **[https://campaign-intelligence-2.vercel.app](https://campaign-intelligence-2.vercel.app)**
 
 ---  
